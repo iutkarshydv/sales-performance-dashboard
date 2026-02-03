@@ -13,7 +13,7 @@ The **Sales Performance Dashboard** is a comprehensive Power BI solution designe
 - 🗺️ **Geographic Analysis** - Regional and territorial performance insights
 - 📈 **Trend Analysis** - Historical trends and year-over-year comparisons
 - 👥 **Team Performance** - Individual and team achievement tracking
-- 💰 **Profitability Analysis** - Margins, costs, and profit drivers
+- � **Profitability Analysis** - Margins, costs, and profit drivers
 - 🎯 **Target Tracking** - Progress monitoring against sales goals
 
 ---

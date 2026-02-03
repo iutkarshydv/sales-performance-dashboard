@@ -1,8 +1,8 @@
 # Sales Performance Dashboard - Project Charter
 
-**Document Version:** 1.0  
-**Date:** January 25, 2026  
-**Project Manager:** [Your Name]  
+**Document Version:** 1.0
+**Date:** January 25, 2026
+**Project Manager:** Utkarsh Yadav
 **Status:** Planning Phase
 
 ---

@@ -302,7 +302,7 @@ DIVIDE(ReturningCustomers, CustomersLastPeriod, 0)
 
 ---
 
-## 📦 Product Measures
+## � Product Measures
 
 ### Total Products Sold
 ```DAX
